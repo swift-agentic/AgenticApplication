@@ -12,6 +12,7 @@ import AgenticHarness
 import AgenticMath
 import AgenticAssertions
 import AgenticIntents
+import AgenticLoa
 import AgenticTasks
 import AgenticIO
 import AgenticSwift
@@ -98,6 +99,8 @@ public struct PrimaryApplication:
         )
         // Mail grants live for one session, starting empty: mail_tool_request_access fills them.
         services = try services.inserting(Email.SessionAccess())
+        // loa_program_run: runs of a goal build on each other within the session.
+        services = try services.inserting(LoaLedgers())
         // frame_tool_check reads what this program decodes, not a stale file.
         services = try services.inserting(
             FrameLang.Modules(compiled: [FrameAgenticModule.module, ContextFrame.module, SensitivityFrame.module] + frameModules)
@@ -158,6 +161,7 @@ public struct PrimaryApplication:
         Assertions.self,
         Tasks.self,
         Intents.self,
+        LoaLang.self,
         Accounting.self,
 
         SystemIO.self,

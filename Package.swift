@@ -169,6 +169,10 @@ let package = Package(
                     name: "AgenticIntents",
                     package: "Agentic"
                 ),
+                .product(
+                    name: "AgenticLoa",
+                    package: "Agentic"
+                ),
                 // [repositories]
                 .product(
                     name: "AgenticIO",
