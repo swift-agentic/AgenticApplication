@@ -201,12 +201,17 @@ public struct PrimaryApplication:
         }
 
         install(Generic.self)
+        install(LoaGeneric.self)
         install(Developer.self)
 
         launches {
             agent(
                 Generic.self,
                 title: "Generic"
+            )
+            agent(
+                LoaGeneric.self,
+                title: "Loa"
             )
             // agent(
             //     Developer.self,

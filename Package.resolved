@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "96ade4a9a33f05e06ed3e1222870b86a4cb2b83d"
+        "revision" : "d4b7796f77d0d5132dc826b290dc41552765fae0"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "1058dd814c1300dcc8d9bf12d2792b3b3c5ac179"
+        "revision" : "912ac9484d6c82bbca9cd7e700b57ecdd7fa4e96"
       }
     },
     {
@@ -97,7 +97,7 @@
       "location" : "https://github.com/swift-agentic/AgenticRuntime.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a21a9bc176d45280679f5d423721bf9425429b16"
+        "revision" : "80180a198c690439163dac7ad6b20e8046a95598"
       }
     },
     {
@@ -556,7 +556,7 @@
       "location" : "https://github.com/swift-lco/Primitives.git",
       "state" : {
         "branch" : "master",
-        "revision" : "05431e58c105831a155d4a3759309ff1e1e30a88"
+        "revision" : "613fb9e91d2d0c631592372f38b975a99f0e0765"
       }
     },
     {
@@ -844,7 +844,7 @@
       "location" : "https://github.com/swift-sdk/UniFi.git",
       "state" : {
         "branch" : "master",
-        "revision" : "78781af5d4f790404273caaf97c8c7650167f6d9"
+        "revision" : "638f9dab8312c764469bd7a8d97966c927883944"
       }
     },
     {
