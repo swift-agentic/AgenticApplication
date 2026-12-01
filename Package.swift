@@ -158,6 +158,10 @@ let package = Package(
                     package: "Agentic"
                 ),
                 .product(
+                    name: "AgenticBlueprint",
+                    package: "Agentic"
+                ),
+                .product(
                     name: "AgenticAssertions",
                     package: "Agentic"
                 ),

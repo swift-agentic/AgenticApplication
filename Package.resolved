@@ -1,5 +1,5 @@
 {
-  "originHash" : "543c6e616600dc13a582ed07bab5c457b77429f0cf33643183b6dd2469fafe9e",
+  "originHash" : "f07e89892fd7f816980da7ca27ee711b448dd7e0580209c2280742274f31aa93",
   "pins" : [
     {
       "identity" : "accounting",
@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "d4b7796f77d0d5132dc826b290dc41552765fae0"
+        "revision" : "342854c7ab2d613b3ff0db8b3239021d4852c87a"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "912ac9484d6c82bbca9cd7e700b57ecdd7fa4e96"
+        "revision" : "f243d4b13ff12aac652e8bf667aa075f23fb74d8"
       }
     },
     {
@@ -97,7 +97,7 @@
       "location" : "https://github.com/swift-agentic/AgenticRuntime.git",
       "state" : {
         "branch" : "master",
-        "revision" : "80180a198c690439163dac7ad6b20e8046a95598"
+        "revision" : "c4d5b441b1e848c3db05903a6fc320327d497b6e"
       }
     },
     {
@@ -146,6 +146,15 @@
       }
     },
     {
+      "identity" : "blueprint",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-tooling/Blueprint.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "007c41a671f9d579d4e24f694683ac496665a710"
+      }
+    },
+    {
       "identity" : "capture",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-lco/Capture.git",
@@ -187,7 +196,7 @@
       "location" : "https://github.com/swift-lco/Cryptography.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c500dc8dfb272c39f1c71b912e4cf6c9c959f6b9"
+        "revision" : "01e17889f2b16c05afc22580f8f3cdee2d84ce3d"
       }
     },
     {
@@ -331,7 +340,7 @@
       "location" : "https://github.com/swift-dsl/HTML.git",
       "state" : {
         "branch" : "master",
-        "revision" : "b61e3bfbf68f17370ce556eba8b01b20477c1a85"
+        "revision" : "f35bf786221edc7b949b6b7f949ca9c74c7ca4fa"
       }
     },
     {
@@ -340,7 +349,7 @@
       "location" : "https://github.com/swift-webc/HTTP.git",
       "state" : {
         "branch" : "master",
-        "revision" : "b07a8876d53e5bd2b8d2c26b5890a70fe8adccaa"
+        "revision" : "61c2487f2a0823eb71907198e85c992aeb280f9e"
       }
     },
     {
@@ -385,7 +394,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "41066378fe9f6a2593e02b6230f2f0c73b98f6a4"
+        "revision" : "78d43c8dde86d841a2caa34d1b3e636e579c28cf"
       }
     },
     {
@@ -412,7 +421,7 @@
       "location" : "https://github.com/loa-lang/loa.git",
       "state" : {
         "branch" : "master",
-        "revision" : "6444ccc46fa933f6fc8ad4dba3591f21be50ee29"
+        "revision" : "6ee2af437710b332b39bcd3eb0ac7781bcf4360c"
       }
     },
     {
@@ -421,7 +430,7 @@
       "location" : "https://github.com/swift-lco/Loggers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "cf76bc8efe94138dc158a1d941c003b57811a0f1"
+        "revision" : "0673fd9b080a0bb9fe1d01e2bac7d73d830fb568"
       }
     },
     {
@@ -493,7 +502,7 @@
       "location" : "https://github.com/swift-langs/Parsers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "df5c6423fddabf4f9b1e38d9915953376b389b52"
+        "revision" : "3725ca2fbc10e61852285652577cf7bee77946e7"
       }
     },
     {
@@ -601,7 +610,7 @@
       "location" : "https://github.com/swift-lco/References.git",
       "state" : {
         "branch" : "master",
-        "revision" : "330ba16ae016c55a366925772057875552b1175a"
+        "revision" : "3ca4c99d9d3f897a0f17ac23a0984ac032fcb3e5"
       }
     },
     {
@@ -646,7 +655,7 @@
       "location" : "https://github.com/swift-lco/Sensitivity.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c1f2225b268bd42cb37b7295c7943588fd054044"
+        "revision" : "32221e8abc270add7e364571883c5a6f63454913"
       }
     },
     {

@@ -10,6 +10,7 @@ import AgenticStandard
 import AgenticSessions
 import AgenticHarness
 import AgenticMath
+import AgenticBlueprint
 import AgenticAssertions
 import AgenticIntents
 import AgenticLoa
@@ -99,6 +100,8 @@ public struct PrimaryApplication:
         )
         // Mail grants live for one session, starting empty: mail_tool_request_access fills them.
         services = try services.inserting(Email.SessionAccess())
+        // Code map indexes per package, reused until a source file changes.
+        services = try services.inserting(AgenticBlueprint.Code.Runtime())
         // loa_program_run: goals as page files under the home's workspaces/, shared with
         // the CLI and the pane; runs of a goal build on each other across sessions.
         services = try services.inserting(
@@ -165,6 +168,7 @@ public struct PrimaryApplication:
         Tasks.self,
         Intents.self,
         LoaLang.self,
+        AgenticBlueprint.Code.self,
         Accounting.self,
 
         SystemIO.self,
