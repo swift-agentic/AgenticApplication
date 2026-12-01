@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "342854c7ab2d613b3ff0db8b3239021d4852c87a"
+        "revision" : "7ef1d6327c82c9a78865132057649dfc6f8076a5"
       }
     },
     {
@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-tooling/Blueprint.git",
       "state" : {
         "branch" : "master",
-        "revision" : "007c41a671f9d579d4e24f694683ac496665a710"
+        "revision" : "fbddccffbb6c24aa0fa3836eccf2113ceeeef517"
       }
     },
     {
@@ -259,7 +259,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "ca3a8fcb0283902c5421e5ae23d5b31c4181be48"
+        "revision" : "b3857c36235f6b8eea8a79b8551f997d1fdf9feb"
       }
     },
     {
@@ -430,7 +430,7 @@
       "location" : "https://github.com/swift-lco/Loggers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "0673fd9b080a0bb9fe1d01e2bac7d73d830fb568"
+        "revision" : "60566bee6148b4d345e58fda37600b713d834670"
       }
     },
     {
