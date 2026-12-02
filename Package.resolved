@@ -1,5 +1,5 @@
 {
-  "originHash" : "f07e89892fd7f816980da7ca27ee711b448dd7e0580209c2280742274f31aa93",
+  "originHash" : "f384ad78ff28b87b977f6f856b9421dac9d3d6af0e180ea79d0ae8dfc0b03423",
   "pins" : [
     {
       "identity" : "accounting",
@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "7ef1d6327c82c9a78865132057649dfc6f8076a5"
+        "revision" : "b2f2454466740a974101a65cf5c2dac58f39964c"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "f243d4b13ff12aac652e8bf667aa075f23fb74d8"
+        "revision" : "36e7a37126d8cc9e4444af2d12e32c14e07120b8"
       }
     },
     {
@@ -52,7 +52,7 @@
       "location" : "https://github.com/swift-agentic/AgenticInterfaces.git",
       "state" : {
         "branch" : "master",
-        "revision" : "418a337e963bb1bdd48b100ffd96e6c2dc776912"
+        "revision" : "cede66629c2b63bbb7c51f53271ba4d0bf541267"
       }
     },
     {
@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-tooling/Blueprint.git",
       "state" : {
         "branch" : "master",
-        "revision" : "e2bb46b72e569651ec8ee9e31b460316ba1e0e15"
+        "revision" : "36389a4a3c247e571cde6a06f9e3700074f8ae47"
       }
     },
     {
@@ -259,7 +259,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "b3857c36235f6b8eea8a79b8551f997d1fdf9feb"
+        "revision" : "b0cf5e31b94ccd30b2ef11190646ab6dbdaddb07"
       }
     },
     {

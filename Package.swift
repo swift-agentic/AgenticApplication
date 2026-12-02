@@ -103,6 +103,14 @@ let package = Package(
             url: "https://github.com/swift-agentic/AgenticPDF.git",
             branch: "master"
         ),
+        .package(
+            url: "https://github.com/swift-tooling/Blueprint.git",
+            branch: "master"
+        ),
+        .package(
+            url: "https://github.com/swift-lco/Surface.git",
+            branch: "master"
+        ),
     ],
     targets: [
         .target(
@@ -138,6 +146,11 @@ let package = Package(
                     package: "AgenticInterfaces"
                 ),
                 .product(name: "AgenticPresentation", package: "AgenticInterfaces"),
+                // code explorer in conversations
+                .product(name: "Blueprint", package: "Blueprint"),
+                .product(name: "BlueprintViews", package: "Blueprint"),
+                .product(name: "BlueprintTerminal", package: "Blueprint"),
+                .product(name: "Surface", package: "Surface"),
 
                 // domains
                 // [core]

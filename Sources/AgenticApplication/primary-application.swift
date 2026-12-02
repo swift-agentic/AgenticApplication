@@ -91,9 +91,15 @@ private let bedrockProfile = BedrockModelProfiles.profile(
 public struct PrimaryApplication:
     AgenticApplicationProviding,
     AgenticVoiceInputProviding,
+    AgenticInteractiveViewsProviding,
     AgenticSessionServicesProviding,
     AgenticFrameModulesProviding
 {
+    /// Code neighbourhoods open as the code explorer in conversations.
+    public static var interactiveViews: (any AgenticInteractiveViewProviding)? {
+        CodeExplorerViews()
+    }
+
     public static func services(for sessionID: String?) throws -> CapabilityServices {
         var services = try CapabilityServices().inserting(
             Scheduling.ConfigurationStore.apple()
