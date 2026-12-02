@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "2f324a43484a119d62c6b62bc3bb58a688b4ffa5"
+        "revision" : "4aaaa19b6c593593c7fec0d4804825b8a9c886f2"
       }
     },
     {
@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-tooling/Blueprint.git",
       "state" : {
         "branch" : "master",
-        "revision" : "40885aa2540d403b19592cfefa1f38ba85534d0d"
+        "revision" : "bf7bf46320e04a83dcc5266a1566f95af881d601"
       }
     },
     {
