@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-tooling/Blueprint.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a385bab801c28fc8a6ae313bcedeac1a606481b6"
+        "revision" : "33dec2d8859d137d751cea2bb52f0b481e268f09"
       }
     },
     {
@@ -196,7 +196,7 @@
       "location" : "https://github.com/swift-lco/Cryptography.git",
       "state" : {
         "branch" : "master",
-        "revision" : "01e17889f2b16c05afc22580f8f3cdee2d84ce3d"
+        "revision" : "e0138600fda5cdeb524e315a891e838694ad454b"
       }
     },
     {
@@ -205,7 +205,7 @@
       "location" : "https://github.com/swift-dsl/CSS.git",
       "state" : {
         "branch" : "master",
-        "revision" : "86b4d1f2ba74592f4c074ab7bcea156efb395075"
+        "revision" : "c3ad5bbeb4ce5aa3cd665d142d1f4233d354c83d"
       }
     },
     {
@@ -232,7 +232,7 @@
       "location" : "https://github.com/swift-dsl/DSL.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4d5aee923560685b5650527181182f8d079683b9"
+        "revision" : "d1373419b85606d3b1ab8200bb07687fc66a56ea"
       }
     },
     {
@@ -340,7 +340,7 @@
       "location" : "https://github.com/swift-dsl/HTML.git",
       "state" : {
         "branch" : "master",
-        "revision" : "f35bf786221edc7b949b6b7f949ca9c74c7ca4fa"
+        "revision" : "9a5d0d41b5eee98fffcf03134c6aa53f7ad9b91d"
       }
     },
     {
@@ -529,7 +529,7 @@
       "location" : "https://github.com/swift-lco/Path.git",
       "state" : {
         "branch" : "master",
-        "revision" : "b598acf7b0156c546307d3819b4318ecaf2d3168"
+        "revision" : "2865f4e5fe7632d2614c45073de8ac86cfe76161"
       }
     },
     {
@@ -619,7 +619,7 @@
       "location" : "https://github.com/swift-lco/Reporting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "073ae9021b5e606684bf35e1bfa1dd2ee393106c"
+        "revision" : "6674d80bc693e1c72822d4f687f2af191867e53e"
       }
     },
     {
