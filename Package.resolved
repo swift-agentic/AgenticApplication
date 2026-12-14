@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "1975887370bbb545aa866a618e925e3ee6bc270c"
+        "revision" : "70903994a400a00d50fe4e57996a2131683a2f2c"
       }
     },
     {
@@ -394,7 +394,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "969369a8c8df97d65fa2f1e317a5cbf802042f25"
+        "revision" : "6c773364c685739589582fe1f9ce90ed4407629b"
       }
     },
     {
@@ -470,6 +470,15 @@
       }
     },
     {
+      "identity" : "mcp",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-agentic/MCP.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "005338455566deeeaf5a486557ed4ad57c1b511b"
+      }
+    },
+    {
       "identity" : "media",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-lco/Media.git",
@@ -529,7 +538,7 @@
       "location" : "https://github.com/swift-lco/Path.git",
       "state" : {
         "branch" : "master",
-        "revision" : "ee1328a2aa710763ab346ee947731a8644fb6eea"
+        "revision" : "3c49636d793ade3fe980d52340c1c98fa84f9650"
       }
     },
     {
@@ -578,15 +587,6 @@
       }
     },
     {
-      "identity" : "protocolcomponents",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-webc/ProtocolComponents.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "e7a14cb15fccdf57e362f569e5683c639f78ab47"
-      }
-    },
-    {
       "identity" : "ranking",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-lco/Ranking.git",
@@ -610,7 +610,7 @@
       "location" : "https://github.com/swift-lco/References.git",
       "state" : {
         "branch" : "master",
-        "revision" : "3ca4c99d9d3f897a0f17ac23a0984ac032fcb3e5"
+        "revision" : "3c88be49184dc809e92e8d81878e8aba32075180"
       }
     },
     {
@@ -857,6 +857,15 @@
       }
     },
     {
+      "identity" : "uri",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-lco/URI.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "a413eefcae70a58c0d620ee483e96fcad53b82c4"
+      }
+    },
+    {
       "identity" : "variables",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-lco/Variables.git",
@@ -889,7 +898,7 @@
       "location" : "https://github.com/swift-lco/Writers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "3808cc5587f79ad3e76e4c94110af985d18f9181"
+        "revision" : "bb159bff4dcfa040dd7660b63e85d51bc70e0f0f"
       }
     },
     {
