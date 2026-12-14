@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "70903994a400a00d50fe4e57996a2131683a2f2c"
+        "revision" : "4b1b65dde836797ab3460371f0b4a46282e39de8"
       }
     },
     {
@@ -394,7 +394,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "6c773364c685739589582fe1f9ce90ed4407629b"
+        "revision" : "304abba27ab4d493bb30bd0ffba5a1fa05d01a04"
       }
     },
     {
@@ -889,7 +889,7 @@
       "location" : "https://github.com/swift-lco/Workspace.git",
       "state" : {
         "branch" : "master",
-        "revision" : "3470bb53233423e7795ac43c342ce654df214920"
+        "revision" : "2a8ef7069d119144e1c7cb2ec4ff26b8d403ea17"
       }
     },
     {
@@ -898,7 +898,7 @@
       "location" : "https://github.com/swift-lco/Writers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "bb159bff4dcfa040dd7660b63e85d51bc70e0f0f"
+        "revision" : "1d408c061395773698a04fc0166a07aa3db3622e"
       }
     },
     {
