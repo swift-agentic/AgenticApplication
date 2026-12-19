@@ -7,4 +7,11 @@ let package: Package = .{
         .missing = .ad_hoc,
     },
     .deploy = .{ .products = ["agentic"] },
+    .distribute = .{
+        .products = ["agentic"],
+        .apps = [
+            .{ .product = "AgenticMacOS", .name = "Agentic", .info_plist = "Support/macos/Info.plist" },
+        ],
+        .summary = "Agentic: agents with tools for mail, files, calendars and more, in the terminal and as a Mac app",
+    },
 };

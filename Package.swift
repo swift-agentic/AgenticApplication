@@ -333,6 +333,10 @@ let package = Package(
                         "-Xlinker", "__TEXT",
                         "-Xlinker", "__info_plist",
                         "-Xlinker", infoPlistPath,
+                        // libltc (Timecode, through AgenticMedia) from Homebrew's static archive,
+                        // the unused dylib dropped: Macs without Homebrew's libltc run it
+                        "/opt/homebrew/opt/libltc/lib/libltc.a",
+                        "-Xlinker", "-dead_strip_dylibs",
                     ]
                 ),
             ]
@@ -363,6 +367,10 @@ let package = Package(
                         "-Xlinker", "__TEXT",
                         "-Xlinker", "__info_plist",
                         "-Xlinker", macOSInfoPlistPath,
+                        // libltc (Timecode, through AgenticMedia) from Homebrew's static archive,
+                        // the unused dylib dropped: Macs without Homebrew's libltc run it
+                        "/opt/homebrew/opt/libltc/lib/libltc.a",
+                        "-Xlinker", "-dead_strip_dylibs",
                     ]
                 ),
             ]
