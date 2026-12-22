@@ -7,7 +7,7 @@
       "location" : "https://github.com/depaix-labs/Accounting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "da41aa013c8384f0a75a1195106ddec227709285"
+        "revision" : "d0dfaa239aeb507e8c0874e43fc1fe83ca76b4c2"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "d437530b4a9283e1ba683aee0c6e27a1caa3d872"
+        "revision" : "a3d0cfafee33613a6f44d7c43db73bae2812061e"
       }
     },
     {
