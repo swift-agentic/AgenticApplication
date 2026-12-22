@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "66104751a41dbb29460f8140e7ee0fd734082e27"
+        "revision" : "3048394cc8b1b0e261a4f4c7a585e76a27d637e3"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "ab3deff45ff3ec96867afef350e7cca8c8db862f"
+        "revision" : "a7cd984900c597abba2ab480e27c5611a4d5ce2e"
       }
     },
     {
@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-agentic/AgenticProviders.git",
       "state" : {
         "branch" : "master",
-        "revision" : "6f6c057a1bf91f94cffd73c33e019c3cb6419141"
+        "revision" : "7ba02c8120c829d0aa300de59e357bfb29d2aa8b"
       }
     },
     {
@@ -97,7 +97,7 @@
       "location" : "https://github.com/swift-agentic/AgenticRuntime.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4542590df83367eeaeb606bedeb973aa372acac6"
+        "revision" : "3f0911733ae3273ebe557cf25b57db953cf07c15"
       }
     },
     {
@@ -808,7 +808,7 @@
       "location" : "https://github.com/swift-lco/Terminal.git",
       "state" : {
         "branch" : "master",
-        "revision" : "e1ce6945a2b1e9fd997bcc044696d8cb80e1fdd4"
+        "revision" : "b34c2e97bc617160f9558c2554a0885f6021f347"
       }
     },
     {
