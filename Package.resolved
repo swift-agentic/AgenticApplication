@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "18c83dd1722023112b59bb82b9ea00f6efee79e0"
+        "revision" : "e92a1df442cb3683b3da96f83e3548b6ce814416"
       }
     },
     {
@@ -97,7 +97,7 @@
       "location" : "https://github.com/swift-agentic/AgenticRuntime.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c4d5b441b1e848c3db05903a6fc320327d497b6e"
+        "revision" : "55927dcad527048ddd464e6874d639a14591c204"
       }
     },
     {
@@ -412,7 +412,7 @@
       "location" : "https://github.com/swift-langs/Lexing.git",
       "state" : {
         "branch" : "master",
-        "revision" : "510259696d892d20fa2d67528c4e6e965c05992c"
+        "revision" : "e95e32138358a54403edb5f474a21f9e1d7f4157"
       }
     },
     {
