@@ -262,32 +262,32 @@ public struct PrimaryApplication:
         // routes to another configured provider instead of stopping the runtime.
         modelSelection(
             default: .init(
-                preferredModelID: KnownModel.claude.opus_5_5,
+                preferredModelID: KnownModel.claude.latest.opus,
                 gateways: fallbackGateways,
                 allowsFallback: true
             ),
             purposes: [
                 // Orchestrator, SwiftLang Planner: decomposition and acceptance.
                 .planner: .init(
-                    preferredModelID: KnownModel.claude.opus_5_5,
+                    preferredModelID: KnownModel.claude.latest.opus,
                     gateways: fallbackGateways,
                     allowsFallback: true
                 ),
                 // Worker, SwiftLang Implementer and Renamer: bounded implementation.
                 .coder: .init(
-                    preferredModelID: KnownModel.claude.sonnet_5_5,
+                    preferredModelID: KnownModel.claude.latest.sonnet,
                     gateways: fallbackGateways,
                     allowsFallback: true
                 ),
                 // Scout, SwiftLang Explorer: high-volume reading.
                 .researcher: .init(
-                    preferredModelID: KnownModel.claude.sonnet_5_5,
+                    preferredModelID: KnownModel.claude.latest.sonnet,
                     gateways: fallbackGateways,
                     allowsFallback: true
                 ),
                 // Reviewers and SwiftLang Verifier: acceptance judgment; strong.
                 .reviewer: .init(
-                    preferredModelID: KnownModel.claude.opus_5_5,
+                    preferredModelID: KnownModel.claude.latest.opus,
                     gateways: fallbackGateways,
                     allowsFallback: true
                 ),
