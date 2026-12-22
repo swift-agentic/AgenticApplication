@@ -1,5 +1,5 @@
 {
-  "originHash" : "f384ad78ff28b87b977f6f856b9421dac9d3d6af0e180ea79d0ae8dfc0b03423",
+  "originHash" : "b40a2c8f03e4dff01ac81080c7aed1ed96cdc4fecad2748b1d5d32e7d1e9806f",
   "pins" : [
     {
       "identity" : "accounting",
@@ -7,7 +7,7 @@
       "location" : "https://github.com/depaix-labs/Accounting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4bc8cb8390d2feac8850afd72aece4ce820f1967"
+        "revision" : "56201e4e7bf040a3c41b6d48aaf6b871facc9964"
       }
     },
     {
@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "5708a2e2abe6be04f3496a28b9227435fefa571e"
+        "revision" : "783fbdb603ec0ec6eda9c191e3a8436597cbb4d5"
       }
     },
     {
@@ -25,7 +25,7 @@
       "location" : "https://github.com/swift-agentic/AgenticAccounting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "cb68efec788697ec0818b2a4992b3c9281e1ce75"
+        "revision" : "ab37662d985103c50051517b534f851c51ef6151"
       }
     },
     {
@@ -34,7 +34,7 @@
       "location" : "https://github.com/swift-agentic/AgenticDomains.git",
       "state" : {
         "branch" : "master",
-        "revision" : "613919633a7f4a1f7a3eea4d6fbeee313a22167e"
+        "revision" : "527dca404fec78bef3deeaa1c9cf6c0353a109e3"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c50d8232dc89d8505958a28c7a55f9a4edef92cc"
+        "revision" : "17c89ee75b3072256234b33c03ad04bc748a5ae3"
       }
     },
     {
@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-agentic/AgenticProviders.git",
       "state" : {
         "branch" : "master",
-        "revision" : "0422d1ee1a1ed67e29dec99182b9a46fac244bef"
+        "revision" : "1471bdea8d2acee701e94311d1de39b0bdf83040"
       }
     },
     {
@@ -103,7 +103,7 @@
     {
       "identity" : "ansi",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/ANSI",
+      "location" : "https://github.com/swift-lco/ANSI.git",
       "state" : {
         "branch" : "master",
         "revision" : "e54aa7c3e993c0217978be04c8e92fce8cf072db"
@@ -115,7 +115,7 @@
       "location" : "https://github.com/swift-sdk/Apple.git",
       "state" : {
         "branch" : "master",
-        "revision" : "1817f37c508da5772afd18033eff7507b3c0f2c2"
+        "revision" : "ea05886b3f7d5313abdd2c35283af62e2e38cc9f"
       }
     },
     {
@@ -124,7 +124,7 @@
       "location" : "https://github.com/swift-lco/Arguments.git",
       "state" : {
         "branch" : "master",
-        "revision" : "68b5d160da9786438294de7773b401a669aa62b8"
+        "revision" : "8360c3da337c72e27eaf561d14cfacba5732f31b"
       }
     },
     {
@@ -151,7 +151,7 @@
       "location" : "https://github.com/swift-tooling/Blueprint.git",
       "state" : {
         "branch" : "master",
-        "revision" : "33dec2d8859d137d751cea2bb52f0b481e268f09"
+        "revision" : "b036b3ff46646caaac0bfc2a57b0dee51d4af0e0"
       }
     },
     {
@@ -160,7 +160,7 @@
       "location" : "https://github.com/swift-lco/Capture.git",
       "state" : {
         "branch" : "master",
-        "revision" : "fca01ad824c02892ac2c477f16ce4df83c87105c"
+        "revision" : "d20d1da0d0f957cda44eb075bc49484c3ababe9f"
       }
     },
     {
@@ -169,7 +169,7 @@
       "location" : "https://github.com/swift-lco/Clipboard.git",
       "state" : {
         "branch" : "master",
-        "revision" : "485cc3201b3b34e6b1a57937b04064e291a45a14"
+        "revision" : "e0f24d43e142678f463f5a102a6f44726b549f34"
       }
     },
     {
@@ -187,7 +187,7 @@
       "location" : "https://github.com/swift-lco/Concatenation.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a2713261392083362820f9089ee73af7a9ba4785"
+        "revision" : "79bcf8fb47c8841990652d4fe7626ef9d8f04c5a"
       }
     },
     {
@@ -196,7 +196,7 @@
       "location" : "https://github.com/swift-lco/Cryptography.git",
       "state" : {
         "branch" : "master",
-        "revision" : "e0138600fda5cdeb524e315a891e838694ad454b"
+        "revision" : "86243c59a7110364cb64ee866c5db719ebe15b76"
       }
     },
     {
@@ -205,7 +205,7 @@
       "location" : "https://github.com/swift-dsl/CSS.git",
       "state" : {
         "branch" : "master",
-        "revision" : "8de48900c4b4b3b3edd38483f2883897962762e9"
+        "revision" : "dcc28d389d780e277c57a04c929151740522d8ee"
       }
     },
     {
@@ -215,6 +215,15 @@
       "state" : {
         "branch" : "master",
         "revision" : "3dafc3991befeff8fd842df00b210a9911bc84aa"
+      }
+    },
+    {
+      "identity" : "distribution",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swift-dist/Distribution.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "bf0471c98a9a4b10c6f24588661eb743076704e6"
       }
     },
     {
@@ -232,7 +241,7 @@
       "location" : "https://github.com/swift-dsl/DSL.git",
       "state" : {
         "branch" : "master",
-        "revision" : "fa0e7c0d4f3967b4837cb0e55ec7d732c723d637"
+        "revision" : "7bf79b2f6d56344199a245cc47e4f2086775ecec"
       }
     },
     {
@@ -259,7 +268,7 @@
       "location" : "https://github.com/swift-tooling/Executable.git",
       "state" : {
         "branch" : "master",
-        "revision" : "fc9c2eecec1826f340001cf683ac6385d8989d45"
+        "revision" : "737cf34a0fc7033ed234951ec399ec63c418111f"
       }
     },
     {
@@ -286,7 +295,7 @@
       "location" : "https://github.com/lco-langs/Frame.git",
       "state" : {
         "branch" : "master",
-        "revision" : "8c3756066075be94da9698d8fceb9d3427600b14"
+        "revision" : "8c2a7219f843dc3c1c10e642b9b97b909e6dafa0"
       }
     },
     {
@@ -304,7 +313,7 @@
       "location" : "https://github.com/swift-langs/Grammar.git",
       "state" : {
         "branch" : "master",
-        "revision" : "3543fba2d80dd915f88f415e54b2a603d57a22c2"
+        "revision" : "5c973b395bb02c95ae04d8ca0f2205898c7516b5"
       }
     },
     {
@@ -340,7 +349,7 @@
       "location" : "https://github.com/swift-dsl/HTML.git",
       "state" : {
         "branch" : "master",
-        "revision" : "acf95225c93a34f12e546c165c5a905314978d45"
+        "revision" : "c3233279ff17027b8623bddbebe5fd97e185c6eb"
       }
     },
     {
@@ -349,7 +358,7 @@
       "location" : "https://github.com/swift-webc/HTTP.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a5cc1a78eb3f0b76d2d0b7a3ee622a098bff66ab"
+        "revision" : "edea5ef3c89f6c8244dadb17d8a4d5ba1f75fff0"
       }
     },
     {
@@ -385,7 +394,7 @@
       "location" : "https://github.com/swift-lco/Interfaces.git",
       "state" : {
         "branch" : "master",
-        "revision" : "313a474b9bf025e64ac50a5429a5f1889bab8738"
+        "revision" : "063649bfcae52c31184588d333e9593cfdf3dd7f"
       }
     },
     {
@@ -394,7 +403,7 @@
       "location" : "https://github.com/swift-lco/IO.git",
       "state" : {
         "branch" : "master",
-        "revision" : "d6afe46e8461b9da1557c70e565e2fc793cf4d70"
+        "revision" : "54961c7011a97145a881593a657600772fe35307"
       }
     },
     {
@@ -403,7 +412,7 @@
       "location" : "https://github.com/swift-langs/Lexing.git",
       "state" : {
         "branch" : "master",
-        "revision" : "511965d70f2dbfd2d08eb1eb4460d90705be65c3"
+        "revision" : "510259696d892d20fa2d67528c4e6e965c05992c"
       }
     },
     {
@@ -448,7 +457,7 @@
       "location" : "https://github.com/swift-sdk/Mail.git",
       "state" : {
         "branch" : "master",
-        "revision" : "147520b32d1322994b96c9aa99a90e34140f4fdf"
+        "revision" : "3a108c8935a52bc9b19ddc3cf18dec4cb6d454c1"
       }
     },
     {
@@ -484,7 +493,7 @@
       "location" : "https://github.com/swift-lco/Media.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4247fb09b1ce69d6b22bd0ffa7306f3f76df21c3"
+        "revision" : "323e592f700656a6a00ced0667a8dd808a673cb3"
       }
     },
     {
@@ -511,7 +520,7 @@
       "location" : "https://github.com/swift-langs/Parsers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "4937683f53f506f0c60d392ec5ed8e3710545d74"
+        "revision" : "41b17802bd5eab20e035ee67c1091d575dd8b20f"
       }
     },
     {
@@ -520,7 +529,7 @@
       "location" : "https://github.com/swift-langs/Parsing.git",
       "state" : {
         "branch" : "master",
-        "revision" : "77ae9c495da7e86e424f17fb1a293533a056ab20"
+        "revision" : "c957d985effb62a9fe795cbac617ae790a5eaeba"
       }
     },
     {
@@ -547,7 +556,7 @@
       "location" : "https://github.com/swift-lco/PDF.git",
       "state" : {
         "branch" : "master",
-        "revision" : "eac8eaee98b2181c9a73291878ec490399ba9aa4"
+        "revision" : "ea3ed7a5434d568f29443b9055969acee855dc20"
       }
     },
     {
@@ -574,7 +583,7 @@
       "location" : "https://github.com/swift-lco/Primitives.git",
       "state" : {
         "branch" : "master",
-        "revision" : "fd742bc75a0d535f9f0de3c320a7df47f1153af5"
+        "revision" : "c31ebf5e78e2bd254c9d678cc08b6edbfce9b8c7"
       }
     },
     {
@@ -583,7 +592,7 @@
       "location" : "https://github.com/swift-lco/Processes.git",
       "state" : {
         "branch" : "master",
-        "revision" : "a64bf55f826c56482c7db04d4a2590bffd8b2c78"
+        "revision" : "76f5bccd1b4a8fee309f5679377dbc5decba6f84"
       }
     },
     {
@@ -619,7 +628,7 @@
       "location" : "https://github.com/swift-lco/Reporting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "6674d80bc693e1c72822d4f687f2af191867e53e"
+        "revision" : "a2224d70ab605c1d91318437998bb64ed35e0dde"
       }
     },
     {
@@ -799,7 +808,7 @@
       "location" : "https://github.com/swift-lco/Terminal.git",
       "state" : {
         "branch" : "master",
-        "revision" : "70ab15bb1a0dc514c9a81749b0f56837a11b0109"
+        "revision" : "e1ce6945a2b1e9fd997bcc044696d8cb80e1fdd4"
       }
     },
     {
@@ -808,7 +817,7 @@
       "location" : "https://github.com/swift-tooling/TestFlows.git",
       "state" : {
         "branch" : "master",
-        "revision" : "33183f81315b9f6716c097a50263b1ceb2cf8626"
+        "revision" : "7e6d08393f00016318032ed8cd713fc04ca4fb25"
       }
     },
     {
@@ -817,7 +826,7 @@
       "location" : "https://github.com/swift-tooling/Testing.git",
       "state" : {
         "branch" : "master",
-        "revision" : "46974bc10780857c246586f5eca4a73dd5c21f4d"
+        "revision" : "90e55bb1c86e782e33601d51771f271194e959d6"
       }
     },
     {
@@ -826,7 +835,7 @@
       "location" : "https://github.com/swift-lco/Timecode.git",
       "state" : {
         "branch" : "master",
-        "revision" : "dbafc31a46d6be225d9f33d26a0881579bd219e5"
+        "revision" : "b43f194fc3cc845c64064c2b5a3c47815084e8fa"
       }
     },
     {
@@ -844,7 +853,7 @@
       "location" : "https://github.com/swift-lco/Transcribe.git",
       "state" : {
         "branch" : "master",
-        "revision" : "42754ecee13b4b0ad6d01110220ccf4785560632"
+        "revision" : "ed3d97cb93b810b9c277bffdf82f556ebc663045"
       }
     },
     {
@@ -871,7 +880,7 @@
       "location" : "https://github.com/swift-lco/Variables.git",
       "state" : {
         "branch" : "master",
-        "revision" : "323082a3be66a694c60dcbaa0f61c69bda0435c5"
+        "revision" : "fab5d1c4bf4c703303f3d6d703dc4d8d7d3f60d1"
       }
     },
     {
@@ -889,7 +898,7 @@
       "location" : "https://github.com/swift-lco/Workspace.git",
       "state" : {
         "branch" : "master",
-        "revision" : "37d8c7d260c1d34d00b83e363bfe6c34f4664deb"
+        "revision" : "64debd7d41627578fa9b7022d2b4dd85a72402d2"
       }
     },
     {
@@ -898,7 +907,7 @@
       "location" : "https://github.com/swift-lco/Writers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "c7d788292e587c28bb2e847d1c5165b776b39feb"
+        "revision" : "46ab466685f65efaf64998344a5bb02ed9ad7501"
       }
     },
     {

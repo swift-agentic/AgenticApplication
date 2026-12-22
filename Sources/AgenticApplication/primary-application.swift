@@ -121,6 +121,16 @@ public struct PrimaryApplication:
         services = try services.inserting(
             Context.Store(home: AgentHomeLocator().resolveHome())
         )
+        // shell_run: plain invocations of `shell.programs` (settings.frame) are
+        // bounded; every other command stays privileged. Unreadable settings
+        // leave the list empty.
+        services = try services.inserting(
+            Shell.CommandPolicy(
+                boundedPrograms: Set(
+                    (try? AgentHomeLocator().resolveHome().settings().shell.programs) ?? []
+                )
+            )
+        )
         // Sensitive values reach models and session records as handles; the
         // values stay in the vault domains/sensitivity.frame configures.
         let privacy = Privacy.session(sessionID)
