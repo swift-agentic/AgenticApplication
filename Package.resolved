@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "86026d164106240737cbaf000067a9cf3dec5091"
+        "revision" : "d437530b4a9283e1ba683aee0c6e27a1caa3d872"
       }
     },
     {
@@ -529,7 +529,7 @@
       "location" : "https://github.com/swift-langs/Parsing.git",
       "state" : {
         "branch" : "master",
-        "revision" : "b528b1e1e83bdb7d7cfeda779e6b722e2fe4ff5f"
+        "revision" : "be5e3bf64ab1625a002c1ccfa55cec0ff2fc1480"
       }
     },
     {
