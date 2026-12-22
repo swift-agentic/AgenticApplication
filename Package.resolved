@@ -7,7 +7,7 @@
       "location" : "https://github.com/depaix-labs/Accounting.git",
       "state" : {
         "branch" : "master",
-        "revision" : "56201e4e7bf040a3c41b6d48aaf6b871facc9964"
+        "revision" : "da41aa013c8384f0a75a1195106ddec227709285"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "9476b14fc5e7f7c7fd6e9554f10026c318d90896"
+        "revision" : "86026d164106240737cbaf000067a9cf3dec5091"
       }
     },
     {
@@ -295,7 +295,7 @@
       "location" : "https://github.com/lco-langs/Frame.git",
       "state" : {
         "branch" : "master",
-        "revision" : "8c2a7219f843dc3c1c10e642b9b97b909e6dafa0"
+        "revision" : "b98626df24cb479f3fa700b72db48779a5c6c1bf"
       }
     },
     {
@@ -484,7 +484,7 @@
       "location" : "https://github.com/swift-agentic/MCP.git",
       "state" : {
         "branch" : "master",
-        "revision" : "005338455566deeeaf5a486557ed4ad57c1b511b"
+        "revision" : "52c17933cf3acbb0841a1763546935e8338024b5"
       }
     },
     {
@@ -520,7 +520,7 @@
       "location" : "https://github.com/swift-langs/Parsers.git",
       "state" : {
         "branch" : "master",
-        "revision" : "41b17802bd5eab20e035ee67c1091d575dd8b20f"
+        "revision" : "7701108d15bf39d05464eeae0746b3d1c83d3e61"
       }
     },
     {
