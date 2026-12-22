@@ -16,7 +16,7 @@
       "location" : "https://github.com/swift-agentic/Agentic.git",
       "state" : {
         "branch" : "master",
-        "revision" : "de0eee7b4b3a68b1fab714d3eb40a175dbc66a5f"
+        "revision" : "66104751a41dbb29460f8140e7ee0fd734082e27"
       }
     },
     {
@@ -43,7 +43,7 @@
       "location" : "https://github.com/swift-agentic/AgenticHost.git",
       "state" : {
         "branch" : "master",
-        "revision" : "43cb24182335f986f20e64528cb83b09c35060d8"
+        "revision" : "ab3deff45ff3ec96867afef350e7cca8c8db862f"
       }
     },
     {
@@ -88,7 +88,7 @@
       "location" : "https://github.com/swift-agentic/AgenticProviders.git",
       "state" : {
         "branch" : "master",
-        "revision" : "99c750025480a6f39b6de46c676cc2d2fca3eea9"
+        "revision" : "6f6c057a1bf91f94cffd73c33e019c3cb6419141"
       }
     },
     {
